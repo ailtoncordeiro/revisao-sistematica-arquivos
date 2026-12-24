@@ -1,0 +1,81 @@
+﻿Subgrupo,Codigo,Categoria,N,Total_subgrupo,Study_ID
+TEC01,AV01,Sem avaliação sistemática ou formal,15,20,ART01 ART02 ART05 ART07 ART09 ART10 ART14 ART17 ART20 ART21 ART22 ART25 ART26 ART27 ART30
+TEC01,AV02,Demonstração qualitativa,13,20,ART01 ART05 ART07 ART14 ART15 ART17 ART20 ART21 ART22 ART25 ART26 ART27 ART31
+TEC01,AV03,Estudo de caso,4,20,ART02 ART07 ART20 ART21
+TEC01,AV04,Métrica quantitativa de XAI,4,20,ART15 ART16 ART19 ART29
+TEC01,AV05,Avaliação indireta por detecção ou ablação,0,20,
+TEC01,AV06,Avaliação com usuários ou especialistas,4,20,ART16 ART19 ART29 ART31
+TEC01,AV07,Avaliação apenas planejada,1,20,ART02
+TEC01,CR01,Fidelidade ou faithfulness,1,20,ART29
+TEC01,CR02,Estabilidade ou consistência,5,20,ART05 ART15 ART16 ART22 ART26
+TEC01,CR03,Robustez,0,20,
+TEC01,CR04,Esparsidade ou complexidade,0,20,
+TEC01,CR05,Compreensibilidade ou usabilidade,5,20,ART16 ART19 ART27 ART29 ART31
+TEC01,CR06,Relevância ou alinhamento com o cenário,8,20,ART02 ART07 ART15 ART17 ART20 ART25 ART29 ART31
+TEC01,CR07,"Custo, latência ou eficiência",3,20,ART16 ART19 ART29
+TEC01,CR08,Completude ou suficiência,2,20,ART16 ART31
+TEC01,CR99,Nenhuma métrica formal de XAI,16,20,ART01 ART02 ART07 ART09 ART10 ART14 ART15 ART17 ART20 ART21 ART22 ART25 ART26 ART27 ART30 ART31
+TEC01,US01,Sem participantes reais,15,20,ART01 ART02 ART05 ART07 ART09 ART10 ART14 ART15 ART17 ART20 ART21 ART22 ART25 ART27 ART30
+TEC01,US02,Especialistas de segurança,2,20,ART29 ART31
+TEC01,US03,Analistas de SOC,2,20,ART16 ART19
+TEC01,US04,Usuários não especialistas,0,20,
+TEC01,US05,Workflow humano apenas simulado ou descrito,2,20,ART01 ART26
+TEC01,US06,Participação humana apenas planejada,1,20,ART02
+TEC01,LST01,Limitações explicitamente discutidas,12,20,ART02 ART05 ART07 ART15 ART16 ART17 ART20 ART21 ART22 ART26 ART29 ART31
+TEC01,LST02,Limitações inferidas,4,20,ART09 ART14 ART19 ART30
+TEC01,LST03,Limitações específicas não discutidas,4,20,ART01 ART10 ART25 ART27
+TEC01,LAC01,Ausência de avaliação formal ou métricas,3,20,ART10 ART21 ART27
+TEC01,LAC02,Ausência ou insuficiência de avaliação humana,4,20,ART02 ART20 ART29 ART31
+TEC01,LAC03,Dependência de surrogate ou aproximação,4,20,ART02 ART05 ART07 ART22
+TEC01,LAC04,"Fidelidade, estabilidade ou robustez",7,20,ART05 ART07 ART15 ART17 ART19 ART27 ART29
+TEC01,LAC05,"Custo, latência ou escalabilidade",10,20,ART07 ART10 ART15 ART16 ART19 ART20 ART22 ART26 ART29 ART31
+TEC01,LAC06,"Contexto, granularidade ou completude insuficientes",7,20,ART02 ART07 ART14 ART19 ART25 ART29 ART31
+TEC01,LAC07,Integração operacional ou usabilidade,2,20,ART15 ART31
+TEC01,LAC08,"Dados sintéticos, escopo limitado ou baixa generalização",10,20,ART01 ART14 ART17 ART19 ART20 ART21 ART25 ART26 ART27 ART30
+TEC01,LAC09,"Falta de comparação, padronização ou rigor de relato",2,20,ART09 ART30
+TEC01,LAC10,Opacidade ou risco da camada de LLM,2,20,ART21 ART31
+TEC01,LAC11,"Privacidade, segurança ou governança",5,20,ART16 ART17 ART20 ART21 ART26
+TEC01,LAC12,Ground truth ou rotulagem inadequados,1,20,ART30
+TEC01,LAC13,Escopo explicativo superficial ou incompleto,3,20,ART15 ART22 ART31
+TEC01,LAC14,Correlação sem causalidade,1,20,ART29
+TEC01,LAC99,Lacuna não especificada,0,20,
+LST03,AV01,Sem avaliação sistemática ou formal,7,7,ART01 ART08 ART10 ART13 ART24 ART25 ART27
+LST03,AV02,Demonstração qualitativa,5,7,ART01 ART08 ART24 ART25 ART27
+LST03,AV03,Estudo de caso,1,7,ART24
+LST03,AV04,Métrica quantitativa de XAI,0,7,
+LST03,AV05,Avaliação indireta por detecção ou ablação,0,7,
+LST03,AV06,Avaliação com usuários ou especialistas,0,7,
+LST03,AV07,Avaliação apenas planejada,0,7,
+LST03,CR01,Fidelidade ou faithfulness,0,7,
+LST03,CR02,Estabilidade ou consistência,0,7,
+LST03,CR03,Robustez,0,7,
+LST03,CR04,Esparsidade ou complexidade,0,7,
+LST03,CR05,Compreensibilidade ou usabilidade,2,7,ART24 ART27
+LST03,CR06,Relevância ou alinhamento com o cenário,2,7,ART24 ART25
+LST03,CR07,"Custo, latência ou eficiência",0,7,
+LST03,CR08,Completude ou suficiência,0,7,
+LST03,CR99,Nenhuma métrica formal de XAI,7,7,ART01 ART08 ART10 ART13 ART24 ART25 ART27
+LST03,US01,Sem participantes reais,7,7,ART01 ART08 ART10 ART13 ART24 ART25 ART27
+LST03,US02,Especialistas de segurança,0,7,
+LST03,US03,Analistas de SOC,0,7,
+LST03,US04,Usuários não especialistas,0,7,
+LST03,US05,Workflow humano apenas simulado ou descrito,1,7,ART01
+LST03,US06,Participação humana apenas planejada,0,7,
+LST03,LST01,Limitações explicitamente discutidas,0,7,
+LST03,LST02,Limitações inferidas,0,7,
+LST03,LST03,Limitações específicas não discutidas,7,7,ART01 ART08 ART10 ART13 ART24 ART25 ART27
+LST03,LAC01,Ausência de avaliação formal ou métricas,2,7,ART10 ART27
+LST03,LAC02,Ausência ou insuficiência de avaliação humana,0,7,
+LST03,LAC03,Dependência de surrogate ou aproximação,0,7,
+LST03,LAC04,"Fidelidade, estabilidade ou robustez",2,7,ART08 ART27
+LST03,LAC05,"Custo, latência ou escalabilidade",2,7,ART10 ART13
+LST03,LAC06,"Contexto, granularidade ou completude insuficientes",1,7,ART25
+LST03,LAC07,Integração operacional ou usabilidade,0,7,
+LST03,LAC08,"Dados sintéticos, escopo limitado ou baixa generalização",6,7,ART01 ART08 ART13 ART24 ART25 ART27
+LST03,LAC09,"Falta de comparação, padronização ou rigor de relato",0,7,
+LST03,LAC10,Opacidade ou risco da camada de LLM,0,7,
+LST03,LAC11,"Privacidade, segurança ou governança",0,7,
+LST03,LAC12,Ground truth ou rotulagem inadequados,0,7,
+LST03,LAC13,Escopo explicativo superficial ou incompleto,0,7,
+LST03,LAC14,Correlação sem causalidade,0,7,
+LST03,LAC99,Lacuna não especificada,0,7,

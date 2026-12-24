@@ -1,0 +1,111 @@
+Trechos da exportação do Parsifal. As consultas específicas não foram preenchidas no relatório.
+
+Research Questions
+
+1.  Quais técnicas de explicabilidade, interpretabilidade ou transparência são empregadas em modelos de detecção de ameaças internas em ambientes corporativos?
+
+2.  Como essas técnicas são aplicadas para explicar os resultados produzidos pelos mecanismos de detecção de ameaças internas?
+
+3.  Que tipos de explicações são produzidas e como são apresentadas para apoiar a interpretação e a investigação de comportamentos suspeitos?
+
+4.  Como a qualidade e a utilidade das explicações produzidas são avaliadas nos estudos de detecção de ameaças internas?
+
+5.  Quais lacunas e limitações são identificados na literatura sobre explicabilidade em modelos de detecção de ameaças internas?
+
+Search String
+
+("insider threat" OR "insider attack" OR "malicious insider" OR "insider risk")
+AND
+("explainable artificial intelligence" OR "explainable AI" OR XAI OR explainability OR interpretability OR SHAP OR LIME)
+
+Sources
+
+- ACM Digital Library (https://dl.acm.org/)
+
+- IEEE Xplore (https://ieeexplore.ieee.org/Xplore/home.jsp)
+
+- Scopus (https://www.elsevier.com/products/scopus)
+
+- SpringerLink (https://link.springer.com/)
+
+Selection Criteria
+
+Inclusion Criteria:
+
+- I1: O estudo deve apresentar características de trabalho científico primário e completo, publicado como artigo de periódico ou trabalho em anais de conferência ou workshop
+
+- I2: A ameaça interna deve constituir parte central do problema investigado, envolvendo usuários com acesso legítimo, contas internas, identidades organizacionais ou credenciais válidas utilizadas de m
+
+- I3: O estudo deve propor, implementar ou avaliar um mecanismo computacional destinado à detecção, classificação, identificação, ranqueamento ou atribuição de risco a comportamentos associados a ameaça
+
+- I4: O estudo deve aplicar ou operacionalizar uma técnica de explicabilidade ou interpretabilidade para explicar as decisões, os resultados ou o funcionamento do mecanismo de detecção de ameaças intern
+
+- I5: O cenário analisado deve representar um ambiente corporativo ou organizacional, real, sintético ou simulado, contendo usuários, contas, identidades, recursos ou atividades internas da organização
+
+Exclusion Criteria:
+
+- E1: Estudos secundários ou terciários, como revisões, surveys, mapeamentos sistemáticos, estudos bibliométricos ou meta-análises, bem como editoriais, resumos, pôsteres, tutoriais, apresentações, posi
+
+- E2: Estudos cujo foco principal seja detecção de intrusão, malware, phishing, ransomware, fraude, DDoS, ataques externos ou cibersegurança genérica, sem abordar explicitamente a detecção de ameaças in
+
+- E3: Estudos centrados exclusivamente em prevenção, mitigação, políticas organizacionais, treinamento, fatores psicológicos, aspectos jurídicos, controles administrativos ou governança, sem propor, im
+
+- E4: Estudos que não aplicam ou operacionalizam efetivamente uma técnica de explicabilidade ou interpretabilidade no mecanismo de detecção de ameaças internas
+
+- E5: Estudos centrados em IoT, IoMT, 5G, redes móveis, veículos, dispositivos médicos, smart environments ou aplicações de XAI em outros domínios, como saúde, finanças, educação ou visão computacional
+
+- E6: Estudos publicados em idioma diferente do inglês
+
+- E7: Impossibilidade de acesso ao texto completo
+
+Data Extraction Form
+
+- Qual é o objetivo principal do estudo?
+
+- Qual dataset ou fonte de dados é utilizada para detectar ameaças internas?
+
+- Qual modelo ou algoritmo é utilizado para detectar/classificar comportamentos suspeitos?
+
+- Qual tipo de ameaça interna ou comportamento suspeito é considerado pelo estudo?
+
+- Qual técnica de explicabilidade, interpretabilidade ou transparência é utilizada?
+
+- A técnica de explicabilidade é intrínseca ao modelo ou pós-hoc?
+
+- A explicação produzida é local, global ou ambas?
+
+- Como a técnica de explicabilidade é aplicada ao mecanismo de detecção?
+
+- Qual aspecto do comportamento detectado é utilizado como objeto da explicação?
+
+- Quais atributos, eventos ou comportamentos são apresentados como relevantes para caracterizar a ameaça interna?
+
+- Qual tipo ou formato de explicação é apresentado ao usuário/analista?
+
+- Para qual público ou stakeholder a explicação é destinada?
+
+- Para quais atividades operacionais de segurança a explicação é utilizada ou proposta?
+
+- Quais métricas são utilizadas para avaliar o desempenho do mecanismo de detecção?
+
+- A qualidade das explicações é avaliada? Se sim, como?
+
+- Quais métricas ou critérios são utilizados para avaliar a qualidade das explicações?
+
+- Existe avaliação das explicações com usuários, especialistas ou analistas de segurança? Se sim, como ela foi realizada?
+
+- Quais limitações relacionadas à explicabilidade são apontadas pelo estudo?
+
+Conducting
+
+Digital Libraries Search Strings
+
+Imported Studies
+
+- ACM Digital Library: 7
+
+- IEEE Xplore: 44
+
+- Scopus: 108
+
+- SpringerLink: 247

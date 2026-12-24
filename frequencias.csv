@@ -1,0 +1,123 @@
+﻿Código,RQ,Dimensão,Categoria,Estudos no corpus,% dos 31 estudos,Status do código
+TEC01,RQ1,Técnica de explicabilidade,SHAP,20,0.6451612903,Consolidado
+TEC02,RQ1,Técnica de explicabilidade,LIME,6,0.1935483871,Consolidado
+TEC03,RQ1,Técnica de explicabilidade,Importância ou atribuição genérica,4,0.1290322581,Consolidado
+TEC04,RQ1,Técnica de explicabilidade,Pesos de atenção,3,0.09677419355,Consolidado
+TEC05,RQ1,Técnica de explicabilidade,Explicador de grafos,2,0.06451612903,Consolidado
+TEC06,RQ1,Técnica de explicabilidade,"Regras, políticas ou contexto",6,0.1935483871,Consolidado
+TEC07,RQ1,Técnica de explicabilidade,Modelo surrogate explícito,3,0.09677419355,Consolidado
+TEC08,RQ1,Técnica de explicabilidade,"LLM, NLG ou raciocínio textual",4,0.1290322581,Consolidado
+TEC09,RQ1,Técnica de explicabilidade,Explicação contrafactual,1,0.03225806452,Consolidado
+TEC10,RQ1,Técnica de explicabilidade,Decomposição ou rastreabilidade intrínseca,3,0.09677419355,Consolidado
+TEC11,RQ1,Técnica de explicabilidade,Integrated Gradients,1,0.03225806452,Consolidado
+TEC12,RQ1,Técnica de explicabilidade,Quantificação de incerteza,2,0.06451612903,Consolidado
+TEC13,RQ1,Técnica de explicabilidade,Modelo intrinsecamente interpretável,2,0.06451612903,Consolidado
+TEC99,RQ1,Técnica de explicabilidade,Técnica não especificada,0,0,Consolidado
+NAT01,RQ1,Natureza da explicabilidade,Pós-hoc,16,0.5161290323,Consolidado
+NAT02,RQ1,Natureza da explicabilidade,Intrínseca,9,0.2903225806,Consolidado
+NAT03,RQ1,Natureza da explicabilidade,Híbrida,6,0.1935483871,Consolidado
+NAT99,RQ1,Natureza da explicabilidade,Natureza não especificada,0,0,Consolidado
+ESC01,RQ1,Alcance da explicação,Local,13,0.4193548387,Consolidado
+ESC02,RQ1,Alcance da explicação,Global,3,0.09677419355,Consolidado
+ESC03,RQ1,Alcance da explicação,Local e global,15,0.4838709677,Consolidado
+ESC99,RQ1,Alcance da explicação,Alcance não especificado,0,0,Consolidado
+AP01,RQ2,Mecanismo de aplicação,Atribuição de atributos ou eventos,23,0.7419354839,Consolidado
+AP02,RQ2,Mecanismo de aplicação,Explicação por modelo surrogate,8,0.2580645161,Consolidado
+AP03,RQ2,Mecanismo de aplicação,Evidência intrínseca do modelo,8,0.2580645161,Consolidado
+AP04,RQ2,Mecanismo de aplicação,"Regras, políticas ou contexto",6,0.1935483871,Consolidado
+AP05,RQ2,Mecanismo de aplicação,Geração textual por IA ou NLG,5,0.1612903226,Consolidado
+AP06,RQ2,Mecanismo de aplicação,Contrafactual ou exemplo,1,0.03225806452,Consolidado
+AP99,RQ2,Mecanismo de aplicação,Aplicação não especificada,0,0,Consolidado
+OBJ01,RQ2,Objeto da explicação,Predição ou classificação,12,0.3870967742,Consolidado
+OBJ02,RQ2,Objeto da explicação,Score de anomalia ou reconstrução,13,0.4193548387,Consolidado
+OBJ03,RQ2,Objeto da explicação,Score de risco ou severidade,9,0.2903225806,Consolidado
+OBJ04,RQ2,Objeto da explicação,"Alerta, evento ou usuário específico",28,0.9032258065,Consolidado
+OBJ05,RQ2,Objeto da explicação,Sequência comportamental,7,0.2258064516,Consolidado
+OBJ06,RQ2,Objeto da explicação,"Nó, aresta ou subgrafo",4,0.1290322581,Consolidado
+OBJ07,RQ2,Objeto da explicação,Violação de política,1,0.03225806452,Consolidado
+OBJ08,RQ2,Objeto da explicação,Funcionamento global do modelo,9,0.2903225806,Consolidado
+OBJ99,RQ2,Objeto da explicação,Objeto não especificado,0,0,Consolidado
+EA01,RQ2,Evidência comportamental,Temporal,26,0.8387096774,Consolidado
+EA02,RQ2,Evidência comportamental,Autenticação e sessão,19,0.6129032258,Consolidado
+EA03,RQ2,Evidência comportamental,Arquivos e recursos,25,0.8064516129,Consolidado
+EA04,RQ2,Evidência comportamental,Dispositivos e USB,23,0.7419354839,Consolidado
+EA05,RQ2,Evidência comportamental,"E-mail, web e comunicação",14,0.4516129032,Consolidado
+EA06,RQ2,Evidência comportamental,"Rede, IP e localização",9,0.2903225806,Consolidado
+EA07,RQ2,Evidência comportamental,"Papel, privilégio e política",15,0.4838709677,Consolidado
+EA08,RQ2,Evidência comportamental,"Frequência, volume e taxa",23,0.7419354839,Consolidado
+EA09,RQ2,Evidência comportamental,"Sequência, transição ou token",8,0.2580645161,Consolidado
+EA10,RQ2,Evidência comportamental,Entidades e relações em grafo,4,0.1290322581,Consolidado
+EA11,RQ2,Evidência comportamental,Biometria comportamental e interação,1,0.03225806452,Consolidado
+EA12,RQ2,Evidência comportamental,Psicometria e perfil humano,2,0.06451612903,Consolidado
+EA13,RQ2,Evidência comportamental,"Conteúdo semântico, sentimento e linguagem",1,0.03225806452,Consolidado
+EA99,RQ2,Evidência comportamental,Evidência não especificada,0,0,Consolidado
+CE01,RQ3,Conteúdo da explicação,Importância ou contribuição de elementos,28,0.9032258065,Consolidado
+CE02,RQ3,Conteúdo da explicação,Regra ou política violada,1,0.03225806452,Consolidado
+CE03,RQ3,Conteúdo da explicação,Contrafactual ou cenário alternativo,1,0.03225806452,Consolidado
+CE04,RQ3,Conteúdo da explicação,Evidência contextual do evento,10,0.3225806452,Consolidado
+CE99,RQ3,Conteúdo da explicação,Conteúdo não especificado,0,0,Consolidado
+FP01,RQ3,Forma de apresentação,"Ranking, lista ou tabela",12,0.3870967742,Consolidado
+FP02,RQ3,Forma de apresentação,Gráfico de barras,10,0.3225806452,Consolidado
+FP03,RQ3,Forma de apresentação,Gráfico beeswarm,5,0.1612903226,Consolidado
+FP04,RQ3,Forma de apresentação,Gráfico waterfall ou force,3,0.09677419355,Consolidado
+FP05,RQ3,Forma de apresentação,Texto ou justificativa em linguagem natural,17,0.5483870968,Consolidado
+FP06,RQ3,Forma de apresentação,Alerta ou dashboard,13,0.4193548387,Consolidado
+FP07,RQ3,Forma de apresentação,Grafo ou subgrafo destacado,2,0.06451612903,Consolidado
+FP08,RQ3,Forma de apresentação,Relatório ou exportação estruturada,4,0.1290322581,Consolidado
+FP09,RQ3,Forma de apresentação,Gráfico de distribuição,1,0.03225806452,Consolidado
+FP10,RQ3,Forma de apresentação,Gráfico de dependência ou interação,1,0.03225806452,Consolidado
+FP99,RQ3,Forma de apresentação,Forma não especificada,1,0.03225806452,Consolidado
+ST01,RQ3,Público-alvo,Analista de segurança ou SOC,31,1,Consolidado
+ST02,RQ3,Público-alvo,Administrador ou usuário não especialista,4,0.1290322581,Consolidado
+ST03,RQ3,Público-alvo,Especialista técnico ou de segurança,2,0.06451612903,Consolidado
+ST04,RQ3,Público-alvo,Gestor ou tomador de decisão,2,0.06451612903,Consolidado
+ST99,RQ3,Público-alvo,Público não especificado,0,0,Consolidado
+OP01,RQ3,Uso operacional,Triagem e priorização de alertas,24,0.7741935484,Consolidado
+OP02,RQ3,Uso operacional,Investigação e análise de causa,19,0.6129032258,Consolidado
+OP03,RQ3,Uso operacional,Revisão de falsos positivos,11,0.3548387097,Consolidado
+OP04,RQ3,Uso operacional,Resposta e mitigação,11,0.3548387097,Consolidado
+OP05,RQ3,Uso operacional,Monitoramento e detecção precoce,8,0.2580645161,Consolidado
+OP06,RQ3,Uso operacional,Apoio à decisão e confiança,26,0.8387096774,Consolidado
+OP07,RQ3,Uso operacional,"Integração, registro ou reporte",3,0.09677419355,Consolidado
+OP08,RQ3,Uso operacional,Auditoria e conformidade,7,0.2258064516,Consolidado
+OP99,RQ3,Uso operacional,Uso operacional não determinável,1,0.03225806452,Consolidado
+AV01,RQ4,Abordagem de avaliação,Sem avaliação sistemática ou formal,25,0.8064516129,Consolidado
+AV02,RQ4,Abordagem de avaliação,Demonstração qualitativa,20,0.6451612903,Consolidado
+AV03,RQ4,Abordagem de avaliação,Estudo de caso,7,0.2258064516,Consolidado
+AV04,RQ4,Abordagem de avaliação,Métrica quantitativa de XAI,4,0.1290322581,Consolidado
+AV05,RQ4,Abordagem de avaliação,Avaliação indireta por detecção ou ablação,3,0.09677419355,Consolidado
+AV06,RQ4,Abordagem de avaliação,Avaliação com usuários ou especialistas,4,0.1290322581,Consolidado
+AV07,RQ4,Abordagem de avaliação,Avaliação apenas planejada,2,0.06451612903,Consolidado
+CR01,RQ4,Critério de qualidade,Fidelidade ou faithfulness,1,0.03225806452,Consolidado
+CR02,RQ4,Critério de qualidade,Estabilidade ou consistência,5,0.1612903226,Consolidado
+CR03,RQ4,Critério de qualidade,Robustez,0,0,Consolidado
+CR04,RQ4,Critério de qualidade,Esparsidade ou complexidade,0,0,Consolidado
+CR05,RQ4,Critério de qualidade,Compreensibilidade ou usabilidade,7,0.2258064516,Consolidado
+CR06,RQ4,Critério de qualidade,Relevância ou alinhamento com o cenário,11,0.3548387097,Consolidado
+CR07,RQ4,Critério de qualidade,"Custo, latência ou eficiência",3,0.09677419355,Consolidado
+CR08,RQ4,Critério de qualidade,Completude ou suficiência,2,0.06451612903,Consolidado
+CR99,RQ4,Critério de qualidade,Nenhuma métrica formal de XAI,27,0.8709677419,Consolidado
+US01,RQ4,Participação humana na avaliação,Sem participantes reais,26,0.8387096774,Consolidado
+US02,RQ4,Participação humana na avaliação,Especialistas de segurança,2,0.06451612903,Consolidado
+US03,RQ4,Participação humana na avaliação,Analistas de SOC,2,0.06451612903,Consolidado
+US04,RQ4,Participação humana na avaliação,Usuários não especialistas,0,0,Consolidado
+US05,RQ4,Participação humana na avaliação,Workflow humano apenas simulado ou descrito,4,0.1290322581,Consolidado
+US06,RQ4,Participação humana na avaliação,Participação humana apenas planejada,1,0.03225806452,Consolidado
+LST01,RQ5,Status da discussão de limitações,Limitações explicitamente discutidas,14,0.4516129032,Consolidado
+LST02,RQ5,Status da discussão de limitações,Limitações inferidas,10,0.3225806452,Consolidado
+LST03,RQ5,Status da discussão de limitações,Limitações específicas não discutidas,7,0.2258064516,Consolidado
+LAC01,RQ5,Tipo de lacuna ou limitação,Ausência de avaliação formal ou métricas,8,0.2580645161,Consolidado
+LAC02,RQ5,Tipo de lacuna ou limitação,Ausência ou insuficiência de avaliação humana,9,0.2903225806,Consolidado
+LAC03,RQ5,Tipo de lacuna ou limitação,Dependência de surrogate ou aproximação,4,0.1290322581,Consolidado
+LAC04,RQ5,Tipo de lacuna ou limitação,"Fidelidade, estabilidade ou robustez",10,0.3225806452,Consolidado
+LAC05,RQ5,Tipo de lacuna ou limitação,"Custo, latência ou escalabilidade",14,0.4516129032,Consolidado
+LAC06,RQ5,Tipo de lacuna ou limitação,"Contexto, granularidade ou completude insuficientes",8,0.2580645161,Consolidado
+LAC07,RQ5,Tipo de lacuna ou limitação,Integração operacional ou usabilidade,3,0.09677419355,Consolidado
+LAC08,RQ5,Tipo de lacuna ou limitação,"Dados sintéticos, escopo limitado ou baixa generalização",14,0.4516129032,Consolidado
+LAC09,RQ5,Tipo de lacuna ou limitação,"Falta de comparação, padronização ou rigor de relato",5,0.1612903226,Consolidado
+LAC10,RQ5,Tipo de lacuna ou limitação,Opacidade ou risco da camada de LLM,4,0.1290322581,Consolidado
+LAC11,RQ5,Tipo de lacuna ou limitação,"Privacidade, segurança ou governança",5,0.1612903226,Consolidado
+LAC12,RQ5,Tipo de lacuna ou limitação,Ground truth ou rotulagem inadequados,1,0.03225806452,Consolidado
+LAC13,RQ5,Tipo de lacuna ou limitação,Escopo explicativo superficial ou incompleto,7,0.2258064516,Consolidado
+LAC14,RQ5,Tipo de lacuna ou limitação,Correlação sem causalidade,1,0.03225806452,Consolidado
+LAC99,RQ5,Tipo de lacuna ou limitação,Lacuna não especificada,0,0,Consolidado
